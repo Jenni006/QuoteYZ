@@ -1,0 +1,9 @@
+{
+  "source": "Kaggle",
+  "dataset_name": "Manufacturing Quality Decisions",
+  "file": "manufacturing_quality_decisions_10000.csv",
+  "license": "CC0",
+  "download_date": "2026-08-23",
+  "row_count": 10000,
+  "notes": "Primary calibration dataset for QuoteYZ. Used to model manufacturing behavior including machine age, material grade, process speed, defect severity, scrap, rework, cycle time, energy consumption, and observed production cost. Used for distribution calibration only and not merged row-by-row with other datasets."
+}

@@ -1,0 +1,9 @@
+{
+  "source": "Kaggle",
+  "dataset_name": "Manufacturing Cost / Economies of Scale",
+  "file": "EconomiesOfScale.csv",
+  "license": "Unknown",
+  "download_date": "2026-08-23",
+  "row_count": 1000,
+  "notes": "Tertiary reference dataset for QuoteYZ. Used only to estimate the shape of the quantity-versus-manufacturing-cost relationship and setup-cost amortization. Not merged row-by-row with other datasets."
+}

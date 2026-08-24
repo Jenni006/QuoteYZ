@@ -1,0 +1,9 @@
+{
+  "source": "Kaggle",
+  "dataset_name": "Activity Based Costing Tire Factory",
+  "file": "Activity_Based_Costing_Tire_Factory_20000_Records_June2024.xlsx",
+  "license": "Apache 2.0",
+  "download_date": "2026-08-23",
+  "row_count": 20000,
+  "notes": "Secondary reference dataset for QuoteYZ. Used to sanity-check cost-driver rates, fixed and variable cost relationships, cost pools, activity costs, and production-efficiency impacts. Not merged row-by-row with the primary dataset."
+}

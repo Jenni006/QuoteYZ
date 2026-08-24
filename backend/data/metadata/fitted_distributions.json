@@ -1,0 +1,230 @@
+{
+  "generator_calibration_version": "v1.0",
+  "quality_distributions": {
+    "grade_A|0-2": {
+      "material_grade": "grade_A",
+      "machine_age_bucket": "0-2",
+      "sample_count": 460,
+      "scrap_rate": {
+        "mean": 0.010869565217391304
+      },
+      "rework_rate": {
+        "mean": 0.23478260869565218
+      },
+      "cycle_time_min": {
+        "mean": 32.741521739130434,
+        "std": 9.835551642416279,
+        "p10": 23.5,
+        "p50": 30.8,
+        "p90": 43.010000000000005
+      }
+    },
+    "grade_A|10+": {
+      "material_grade": "grade_A",
+      "machine_age_bucket": "10+",
+      "sample_count": 441,
+      "scrap_rate": {
+        "mean": 0.034013605442176874
+      },
+      "rework_rate": {
+        "mean": 0.25396825396825395
+      },
+      "cycle_time_min": {
+        "mean": 33.85736961451247,
+        "std": 11.723463123616753,
+        "p10": 23.5,
+        "p50": 31.0,
+        "p90": 49.8
+      }
+    },
+    "grade_A|2-5": {
+      "material_grade": "grade_A",
+      "machine_age_bucket": "2-5",
+      "sample_count": 1345,
+      "scrap_rate": {
+        "mean": 0.021561338289962824
+      },
+      "rework_rate": {
+        "mean": 0.20446096654275092
+      },
+      "cycle_time_min": {
+        "mean": 33.43568773234201,
+        "std": 10.958069670992296,
+        "p10": 24.1,
+        "p50": 31.1,
+        "p90": 45.66000000000002
+      }
+    },
+    "grade_A|5-10": {
+      "material_grade": "grade_A",
+      "machine_age_bucket": "5-10",
+      "sample_count": 2735,
+      "scrap_rate": {
+        "mean": 0.019744058500914076
+      },
+      "rework_rate": {
+        "mean": 0.24058500914076783
+      },
+      "cycle_time_min": {
+        "mean": 34.286106032906766,
+        "std": 11.645129715766128,
+        "p10": 24.2,
+        "p50": 31.2,
+        "p90": 49.85999999999999
+      }
+    },
+    "grade_B|0-2": {
+      "material_grade": "grade_B",
+      "machine_age_bucket": "0-2",
+      "sample_count": 331,
+      "scrap_rate": {
+        "mean": 0.027190332326283987
+      },
+      "rework_rate": {
+        "mean": 0.21450151057401812
+      },
+      "cycle_time_min": {
+        "mean": 33.19939577039275,
+        "std": 11.370754602921515,
+        "p10": 23.2,
+        "p50": 30.6,
+        "p90": 45.9
+      }
+    },
+    "grade_B|10+": {
+      "material_grade": "grade_B",
+      "machine_age_bucket": "10+",
+      "sample_count": 308,
+      "scrap_rate": {
+        "mean": 0.05194805194805195
+      },
+      "rework_rate": {
+        "mean": 0.30844155844155846
+      },
+      "cycle_time_min": {
+        "mean": 36.66558441558441,
+        "std": 14.082201115475321,
+        "p10": 24.5,
+        "p50": 31.9,
+        "p90": 60.43
+      }
+    },
+    "grade_B|2-5": {
+      "material_grade": "grade_B",
+      "machine_age_bucket": "2-5",
+      "sample_count": 952,
+      "scrap_rate": {
+        "mean": 0.014705882352941176
+      },
+      "rework_rate": {
+        "mean": 0.25
+      },
+      "cycle_time_min": {
+        "mean": 34.299369747899156,
+        "std": 11.812413920564913,
+        "p10": 24.21,
+        "p50": 31.15,
+        "p90": 48.84999999999999
+      }
+    },
+    "grade_B|5-10": {
+      "material_grade": "grade_B",
+      "machine_age_bucket": "5-10",
+      "sample_count": 1868,
+      "scrap_rate": {
+        "mean": 0.030513918629550323
+      },
+      "rework_rate": {
+        "mean": 0.25910064239828695
+      },
+      "cycle_time_min": {
+        "mean": 35.37740899357602,
+        "std": 12.928869856579123,
+        "p10": 24.37,
+        "p50": 31.4,
+        "p90": 55.73
+      }
+    },
+    "grade_C|0-2": {
+      "material_grade": "grade_C",
+      "machine_age_bucket": "0-2",
+      "sample_count": 134,
+      "scrap_rate": {
+        "mean": 0.007462686567164179
+      },
+      "rework_rate": {
+        "mean": 0.208955223880597
+      },
+      "cycle_time_min": {
+        "mean": 33.4223880597015,
+        "std": 10.916026996215797,
+        "p10": 24.86,
+        "p50": 30.700000000000003,
+        "p90": 47.24000000000001
+      }
+    },
+    "grade_C|10+": {
+      "material_grade": "grade_C",
+      "machine_age_bucket": "10+",
+      "sample_count": 135,
+      "scrap_rate": {
+        "mean": 0.05185185185185185
+      },
+      "rework_rate": {
+        "mean": 0.34814814814814815
+      },
+      "cycle_time_min": {
+        "mean": 38.739999999999995,
+        "std": 15.123492647227566,
+        "p10": 25.38,
+        "p50": 33.6,
+        "p90": 62.1
+      }
+    },
+    "grade_C|2-5": {
+      "material_grade": "grade_C",
+      "machine_age_bucket": "2-5",
+      "sample_count": 429,
+      "scrap_rate": {
+        "mean": 0.006993006993006993
+      },
+      "rework_rate": {
+        "mean": 0.21212121212121213
+      },
+      "cycle_time_min": {
+        "mean": 34.086247086247084,
+        "std": 11.473578837922396,
+        "p10": 24.5,
+        "p50": 31.1,
+        "p90": 47.379999999999995
+      }
+    },
+    "grade_C|5-10": {
+      "material_grade": "grade_C",
+      "machine_age_bucket": "5-10",
+      "sample_count": 862,
+      "scrap_rate": {
+        "mean": 0.04408352668213457
+      },
+      "rework_rate": {
+        "mean": 0.2633410672853828
+      },
+      "cycle_time_min": {
+        "mean": 36.08491879350348,
+        "std": 13.782785807097024,
+        "p10": 24.4,
+        "p50": 32.0,
+        "p90": 60.089999999999996
+      }
+    }
+  },
+  "economies_of_scale": {
+    "model": "cost_per_unit = a + b / quantity",
+    "a": -9.676471341616464,
+    "b": 82.34691797789496,
+    "r_squared": 0.9052103632956509,
+    "sample_count": 1000,
+    "quantity_min": 1,
+    "quantity_max": 10
+  }
+}
